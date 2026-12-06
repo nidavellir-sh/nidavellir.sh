@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Agent-native, transactional, fail-closed Linux infrastructure.">
+  <title>Nidavellir — Agent-native, fail-closed Linux infrastructure</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Nidavellir home">
+        <img src="/favicon.svg" width="28" height="28" alt="" aria-hidden="true">
+        <span>nidavellir.sh</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="https://github.com/nidavellir-sh">GitHub</a>
+        <a href="https://github.com/nidavellir-sh/.github/blob/main/SECURITY.md">Security</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">NIDAVELLIR · LINUX INFRASTRUCTURE</p>
+        <h1>Agent-native, transactional, fail-closed Linux infrastructure.</h1>
+        <p class="lead">
+          We build minimal, statically linked Linux primitives engineered so both human operators and autonomous agents can inspect and mutate hosts safely without fragile shell scraping or silent partial failures.
+        </p>
+      </section>
+
+      <section aria-labelledby="principles-heading">
+        <h2 id="principles-heading">Design Principles</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Fail-Closed Defaults</h3>
+            <p>Unverified peers, invalid requests, missing policies, and out-of-range states reject explicitly before touching system state.</p>
+          </article>
+          <article class="card">
+            <h3>Typed Contracts &amp; Origin Redaction</h3>
+            <p>Versioned JSON envelopes, bounded query windows, and origin-side secret redaction replace unstructured stdout parsing.</p>
+          </article>
+          <article class="card">
+            <h3>Transactional Rollback</h3>
+            <p>State mutations validate invariants up front and revert automatically when verification checks or commit deadlines fail.</p>
+          </article>
+          <article class="card">
+            <h3>Static Musl Binaries</h3>
+            <p>Single-binary Rust components compiled statically against musl with tight attack surfaces and reproducible builds.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="work-heading">
+        <h2 id="work-heading">Current Work</h2>
+        <article class="project">
+          <div class="project-head">
+            <h3>Gleipnir</h3>
+            <span class="badge">Phase 1 · Private development</span>
+          </div>
+          <p>
+            Agent-native, transactional, fail-closed Linux control plane in Rust (<code>gleipnird</code> + <code>gleipnirctl</code>). Currently completing Phase 1 read-only observation collectors, Unix socket peer authentication, and security verification before public release under Apache-2.0.
+          </p>
+          <p class="meta">Apache-2.0 · DCO (<code>Signed-off-by</code>) · Rust / Linux</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span><a href="https://github.com/nidavellir-sh">github.com/nidavellir-sh</a></span>
+      <span aria-hidden="true">·</span>
+      <span><a href="mailto:security@nidavellir.sh">security@nidavellir.sh</a></span>
+      <span aria-hidden="true">·</span>
+      <span><a href="/.well-known/security.txt">security.txt</a></span>
+      <span aria-hidden="true">·</span>
+      <span>Apache-2.0</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Nidavellir">
+  <rect width="256" height="256" rx="44" fill="#0d1117"/>
+  <rect x="14" y="14" width="228" height="228" rx="34" fill="none" stroke="#30363d" stroke-width="2"/>
+  <!-- Minimalist geometric forge anvil & rune mark -->
+  <path d="M56 84 H200 V106 L170 124 H146 V154 L182 180 H74 L110 154 V124 H86 L56 106 Z" fill="#e6edf3"/>
+  <path d="M96 64 H160 L146 76 H110 Z" fill="#d29922"/>
+  <rect x="118" y="130" width="20" height="18" rx="2" fill="#d29922"/>
+</svg>
